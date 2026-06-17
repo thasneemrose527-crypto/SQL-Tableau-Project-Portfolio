@@ -1,0 +1,101 @@
+OrderID,OrderDate,Customer,Region,Category,SubCategory,Product,Sales,Profit,Quantity
+1,2024-07-14,Arun,East,Furniture,Chairs,Office Chair,37951,2111,1
+2,2024-06-19,Meena,East,Furniture,Bookcases,Wood Bookcase,32722,6493,1
+3,2024-07-05,Ravi,South,Technology,Accessories,Headphones,44084,12004,2
+4,2024-09-27,Meena,East,Furniture,Bookcases,Metal Shelf,19192,1243,1
+5,2024-01-08,Karthik,North,Furniture,Tables,Dining Table,49627,9595,3
+6,2024-04-24,John,West,Technology,Accessories,Headphones,23294,4346,2
+7,2024-08-07,Karthik,West,Technology,Phones,iPhone,35508,3227,3
+8,2024-09-25,Anu,South,Office Supplies,Binders,Ring Binder,37605,2251,4
+9,2024-02-15,Anu,North,Furniture,Bookcases,Wood Bookcase,45084,5615,4
+10,2024-08-28,Sara,East,Furniture,Chairs,Office Chair,11873,2963,5
+11,2024-05-31,Priya,South,Technology,Accessories,Headphones,13885,2627,2
+12,2024-10-20,Arun,East,Furniture,Tables,Study Table,20543,1490,1
+13,2024-08-22,Ravi,West,Technology,Accessories,Mouse,14386,3034,5
+14,2024-03-09,Sara,North,Furniture,Chairs,Office Chair,2617,281,2
+15,2024-06-09,Arun,West,Technology,Phones,iPhone,6124,1442,2
+16,2024-03-12,Ravi,West,Office Supplies,Paper,Color Paper,27560,1659,3
+17,2024-05-25,Meena,North,Technology,Machines,Scanner,34136,7662,3
+18,2024-09-21,John,East,Technology,Phones,iPhone,36270,6240,5
+19,2024-09-13,Meena,South,Furniture,Chairs,Office Chair,14233,1162,3
+20,2024-09-17,Meena,South,Office Supplies,Storage,File Box,40666,3029,2
+21,2024-06-07,Ravi,West,Office Supplies,Storage,Drawer Organizer,31201,6180,5
+22,2024-05-02,Anu,North,Furniture,Chairs,Gaming Chair,36492,4302,4
+23,2024-05-27,Meena,South,Office Supplies,Paper,A4 Sheets,49191,7624,2
+24,2024-07-23,Arun,South,Furniture,Chairs,Office Chair,8003,2244,2
+25,2024-05-03,Sara,North,Office Supplies,Paper,Color Paper,17430,4971,1
+26,2024-08-06,Sara,South,Furniture,Tables,Dining Table,35753,10310,2
+27,2024-05-30,Ravi,North,Furniture,Bookcases,Metal Shelf,16175,1082,4
+28,2024-02-28,John,East,Furniture,Tables,Study Table,3035,672,5
+29,2024-06-22,Arun,East,Office Supplies,Paper,A4 Sheets,40261,3121,1
+30,2024-03-06,Karthik,South,Furniture,Bookcases,Metal Shelf,23792,2120,2
+31,2024-03-04,Ravi,South,Furniture,Bookcases,Wood Bookcase,32394,1709,1
+32,2024-01-14,Arun,South,Office Supplies,Binders,Plastic Binder,39765,3209,3
+33,2024-07-30,Arun,North,Office Supplies,Binders,Plastic Binder,28298,8470,2
+34,2024-10-23,Anu,West,Technology,Machines,Printer,32295,2344,1
+35,2024-05-09,Ravi,North,Furniture,Bookcases,Wood Bookcase,18736,5104,1
+36,2024-04-22,Priya,North,Office Supplies,Storage,File Box,30188,4824,2
+37,2024-08-03,John,South,Technology,Accessories,Mouse,47117,13459,2
+38,2024-07-23,Sara,South,Technology,Phones,Samsung Galaxy,30712,6283,2
+39,2024-01-24,Sara,North,Furniture,Chairs,Office Chair,9861,2710,1
+40,2024-02-13,Karthik,South,Technology,Machines,Printer,32807,7480,3
+41,2024-03-14,John,East,Technology,Phones,iPhone,47641,11806,2
+42,2024-10-06,Meena,West,Office Supplies,Paper,A4 Sheets,18970,1048,5
+43,2024-08-01,Arun,North,Technology,Accessories,Keyboard,26063,6577,2
+44,2024-09-27,Meena,South,Furniture,Bookcases,Wood Bookcase,16564,1916,5
+45,2024-08-09,Arun,South,Furniture,Chairs,Gaming Chair,8215,2386,3
+46,2024-01-20,Sara,East,Furniture,Bookcases,Wood Bookcase,47551,2679,3
+47,2024-04-23,Ravi,North,Technology,Accessories,Mouse,2954,763,2
+48,2024-09-04,Ravi,East,Furniture,Bookcases,Metal Shelf,46187,7201,4
+49,2024-02-09,Anu,East,Office Supplies,Paper,Color Paper,7948,1733,5
+50,2024-06-20,Priya,North,Furniture,Tables,Study Table,17609,1079,2
+51,2024-02-13,Ravi,West,Furniture,Bookcases,Wood Bookcase,6096,775,2
+52,2024-02-10,Arun,East,Office Supplies,Storage,Drawer Organizer,2525,643,5
+53,2024-07-04,Meena,East,Technology,Accessories,Headphones,13387,721,1
+54,2024-10-24,Karthik,South,Technology,Accessories,Keyboard,6611,1101,1
+55,2024-07-13,Karthik,East,Furniture,Chairs,Gaming Chair,28751,7436,3
+56,2024-09-07,Anu,East,Furniture,Tables,Study Table,5194,1259,2
+57,2024-03-26,Meena,East,Furniture,Tables,Study Table,7996,1767,1
+58,2024-06-21,Arun,West,Office Supplies,Paper,A4 Sheets,29810,5889,4
+59,2024-09-12,Karthik,South,Furniture,Tables,Study Table,7940,917,3
+60,2024-08-16,Priya,East,Furniture,Chairs,Gaming Chair,8952,1901,3
+61,2024-03-31,Ravi,North,Furniture,Chairs,Office Chair,43648,10328,2
+62,2024-03-01,Meena,East,Office Supplies,Binders,Plastic Binder,2592,553,5
+63,2024-05-29,Ravi,North,Technology,Phones,Samsung Galaxy,18456,1235,4
+64,2024-08-31,Karthik,North,Furniture,Bookcases,Wood Bookcase,32062,7327,3
+65,2024-09-10,John,North,Furniture,Tables,Dining Table,30596,5617,3
+66,2024-02-28,Karthik,West,Technology,Machines,Printer,38589,10144,4
+67,2024-01-05,Meena,North,Furniture,Bookcases,Metal Shelf,18079,2273,1
+68,2024-06-22,Priya,East,Office Supplies,Binders,Ring Binder,47723,4620,3
+69,2024-06-20,Priya,West,Furniture,Bookcases,Metal Shelf,3056,367,1
+70,2024-05-18,Sara,East,Furniture,Chairs,Gaming Chair,42697,7964,2
+71,2024-03-22,Meena,West,Technology,Machines,Scanner,23976,4012,1
+72,2024-02-19,Sara,East,Office Supplies,Storage,Drawer Organizer,3111,608,2
+73,2024-03-17,Meena,North,Office Supplies,Paper,Color Paper,30991,2636,4
+74,2024-08-10,Karthik,South,Technology,Accessories,Headphones,14099,3379,5
+75,2024-07-19,Arun,North,Furniture,Chairs,Gaming Chair,18343,2611,3
+76,2024-10-25,Anu,West,Furniture,Chairs,Office Chair,38283,6186,2
+77,2024-08-05,Karthik,North,Furniture,Bookcases,Metal Shelf,1542,79,2
+78,2024-03-30,Priya,West,Furniture,Chairs,Office Chair,47418,10291,3
+79,2024-02-27,Ravi,East,Office Supplies,Binders,Ring Binder,19956,5484,2
+80,2024-09-15,Arun,East,Furniture,Tables,Dining Table,10322,1023,5
+81,2024-01-31,Meena,South,Office Supplies,Storage,File Box,33372,7969,3
+82,2024-10-11,John,East,Office Supplies,Binders,Plastic Binder,12198,3237,2
+83,2024-01-02,Karthik,South,Furniture,Tables,Dining Table,15814,1237,1
+84,2024-07-28,Priya,South,Furniture,Chairs,Office Chair,4318,736,4
+85,2024-01-12,Karthik,West,Technology,Machines,Scanner,21635,6252,3
+86,2024-07-29,Sara,West,Office Supplies,Storage,File Box,24292,6647,3
+87,2024-05-30,Sara,North,Furniture,Tables,Study Table,32970,2981,3
+88,2024-09-20,Priya,East,Technology,Accessories,Keyboard,28879,8440,3
+89,2024-08-07,Sara,East,Office Supplies,Storage,File Box,616,115,2
+90,2024-04-14,Arun,North,Furniture,Bookcases,Wood Bookcase,2351,304,5
+91,2024-02-02,Anu,South,Technology,Phones,Samsung Galaxy,26026,5788,4
+92,2024-06-01,John,North,Furniture,Tables,Dining Table,11136,1190,4
+93,2024-02-01,Meena,North,Technology,Machines,Scanner,34229,4035,5
+94,2024-02-08,Karthik,South,Furniture,Tables,Dining Table,23029,1193,3
+95,2024-10-14,Anu,West,Office Supplies,Binders,Ring Binder,24530,4367,3
+96,2024-02-18,John,South,Office Supplies,Paper,Color Paper,49564,13829,4
+97,2024-10-06,Anu,South,Furniture,Bookcases,Wood Bookcase,36848,2047,2
+98,2024-02-17,Karthik,East,Technology,Phones,OnePlus,13361,2990,3
+99,2024-10-16,Priya,South,Technology,Phones,Samsung Galaxy,24851,2155,3
+100,2024-05-28,Sara,East,Technology,Accessories,Keyboard,40087,8461,2

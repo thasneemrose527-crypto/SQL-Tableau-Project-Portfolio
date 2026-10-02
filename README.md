@@ -1,5 +1,5 @@
 
-E-Commerance Sales Analysis Project
+E-Commerce Sales Analysis Project
 
 ## Tools Used
 - SQL (Data cleaning & analysis)
